@@ -4,6 +4,8 @@ A focused dark colorscheme for Neovim anchored by warm yellow keywords and UI ac
 
 `dark-yellow` splits background tone and color intensity into two independent options, so you can mix any dark canvas (from pitch near-black to soft warm charcoal/brown) with either balanced (`standard`) or punchy (`high`) foreground and syntax colors.
 
+![dark-yellow default preview](assets/preview-default.png)
+
 ## Features
 
 - **Three ready-to-use colorschemes**: `dark-yellow`, `dark-yellow-hard`, and `dark-yellow-soft`.
@@ -97,6 +99,20 @@ return {
 |---|---|---|
 | `standard` *(default)* | `soft` | Balanced foreground (`#dcdcdc`) and soft yellow (`#FFF785`) for long sessions |
 | `high` | `hard` | Brighter foreground (`#e8e8e8`) and richer gold-yellow (`#FFEB80`) with stronger saturation |
+
+## Screenshots
+
+### `dark-yellow-hard` (`hard` background + `high` intensity)
+
+![dark-yellow-hard preview](assets/preview-hard.png)
+
+### `dark-yellow-soft` (`soft` background + `standard` intensity)
+
+![dark-yellow-soft preview](assets/preview-soft.png)
+
+### Background palettes & float styles (`obsidian`, `slate`, `espresso`, `warm`)
+
+![dark-yellow background palettes](assets/preview-palettes.png)
 
 ## Configuration
 
